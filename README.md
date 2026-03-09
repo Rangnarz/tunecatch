@@ -1,58 +1,65 @@
-# 🚀 Welcome to Z.ai Code Scaffold
+# TuneCatch AI 🎵
 
-A modern, production-ready web application scaffold powered by cutting-edge technologies, designed to accelerate your development with [Z.ai](https://chat.z.ai)'s AI-powered coding assistance.
+TuneCatch AI คือระบบเว็บไซต์สำหรับระบุเพลงจากเสียงที่ได้ยินในสภาพแวดล้อม  
+ผู้ใช้สามารถกดฟังเสียงผ่านไมโครโฟนของอุปกรณ์ และระบบจะวิเคราะห์เสียงด้วย AI  
+เพื่อระบุชื่อเพลงและศิลปิน คล้ายกับแอปพลิเคชันอย่าง Shazam
 
-## ✨ Technology Stack
+โปรเจกต์นี้ถูกพัฒนาขึ้นเพื่อช่วยให้ผู้ใช้ โดยเฉพาะนักศึกษา  
+สามารถค้นหาเพลงที่ได้ยินในชีวิตประจำวันได้รวดเร็วและสะดวกมากขึ้น
 
-This scaffold provides a robust foundation built with:
+---
 
-### 🎯 Core Framework
-- **⚡ Next.js 16** - The React framework for production with App Router
-- **📘 TypeScript 5** - Type-safe JavaScript for better developer experience
-- **🎨 Tailwind CSS 4** - Utility-first CSS framework for rapid UI development
+# Features
 
-### 🧩 UI Components & Styling
-- **🧩 shadcn/ui** - High-quality, accessible components built on Radix UI
-- **🎯 Lucide React** - Beautiful & consistent icon library
-- **🌈 Framer Motion** - Production-ready motion library for React
-- **🎨 Next Themes** - Perfect dark mode in 2 lines of code
+- 🎤 **Music Identification จากไมโครโฟน**  
+  ผู้ใช้สามารถกดปุ่มฟังเสียง และระบบจะรับเสียงผ่านไมโครโฟนของอุปกรณ์
 
-### 📋 Forms & Validation
-- **🎣 React Hook Form** - Performant forms with easy validation
-- **✅ Zod** - TypeScript-first schema validation
+- 🤖 **AI วิเคราะห์เสียงเพลง**  
+  ระบบจะวิเคราะห์สัญญาณเสียง และสร้าง audio fingerprint  
+  เพื่อนำไปเปรียบเทียบกับฐานข้อมูลเพลง
 
-### 🔄 State Management & Data Fetching
-- **🐻 Zustand** - Simple, scalable state management
-- **🔄 TanStack Query** - Powerful data synchronization for React
-- **🌐 Fetch** - Promise-based HTTP request
+- 🎵 **แสดงข้อมูลเพลง**  
+  เมื่อระบบพบเพลงที่ตรงกัน จะแสดงชื่อเพลงและศิลปิน
 
-### 🗄️ Database & Backend
-- **🗄️ Prisma** - Next-generation TypeScript ORM
-- **🔐 NextAuth.js** - Complete open-source authentication solution
+- ⚠️ **Guardrail (ข้อจำกัดของระบบ)**  
+  หากเสียงมี noise มาก หรือเสียงสั้นเกินไป  
+  ระบบอาจไม่สามารถระบุเพลงได้อย่างถูกต้อง
 
-### 🎨 Advanced UI Features
-- **📊 TanStack Table** - Headless UI for building tables and datagrids
-- **🖱️ DND Kit** - Modern drag and drop toolkit for React
-- **📊 Recharts** - Redefined chart library built with React and D3
-- **🖼️ Sharp** - High performance image processing
+- 💬 **Human-in-the-loop (ผู้ใช้ช่วยตรวจสอบผลลัพธ์)**  
+  ผู้ใช้สามารถให้ feedback ได้ว่าผลลัพธ์ถูกต้องหรือไม่
 
-### 🌍 Internationalization & Utilities
-- **🌍 Next Intl** - Internationalization library for Next.js
-- **📅 Date-fns** - Modern JavaScript date utility library
-- **🪝 ReactUse** - Collection of essential React hooks for modern development
+---
 
-## 🎯 Why This Scaffold?
+## How to Run
 
-- **🏎️ Fast Development** - Pre-configured tooling and best practices
-- **🎨 Beautiful UI** - Complete shadcn/ui component library with advanced interactions
-- **🔒 Type Safety** - Full TypeScript configuration with Zod validation
-- **📱 Responsive** - Mobile-first design principles with smooth animations
-- **🗄️ Database Ready** - Prisma ORM configured for rapid backend development
-- **🔐 Auth Included** - NextAuth.js for secure authentication flows
-- **📊 Data Visualization** - Charts, tables, and drag-and-drop functionality
-- **🌍 i18n Ready** - Multi-language support with Next Intl
-- **🚀 Production Ready** - Optimized build and deployment settings
-- **🤖 AI-Friendly** - Structured codebase perfect for AI assistance
+1. เปิดเว็บไซต์ TuneCatch AI
+2. กดปุ่ม **Start Listening**
+3. อนุญาตให้เว็บไซต์ใช้ไมโครโฟน
+4. ระบบจะเริ่มรับเสียงจากสภาพแวดล้อม
+5. AI จะวิเคราะห์เสียงเพลง
+6. ระบบจะแสดงชื่อเพลงและศิลปิน
+
+---
+
+# Team Contribution
+
+โปรเจกต์นี้พัฒนาโดยทีมจำนวน 3 คน
+
+### นายธนวัฒน์ สว่างศรี – Research & Project Concept 
+- ศึกษาและค้นคว้าข้อมูลเกี่ยวกับระบบ Music Identification
+- วิเคราะห์ปัญหาและกำหนดแนวคิดของโปรเจกต์
+- ช่วยกำหนด workflow และขอบเขตของระบบ
+
+### นายภูมิพัฒน์ คำหาญ – Documentation & Presentation
+- จัดทำ Problem Statement ตาม requirement ของรายวิชา
+- ออกแบบและจัดทำสไลด์สำหรับการนำเสนอ
+- จัดโครงสร้างเนื้อหาการพรีเซนต์ เช่น Problem, Impact, Solution และ Demo Flow
+
+### นายณัฐกฤต ศิริภาพ – Database & Web Development
+- ออกแบบและพัฒนา database ของระบบ
+- พัฒนาเว็บไซต์สำหรับระบบ TuneCatch AI
+- ใช้แนวทาง vibe coding ในการพัฒนาและทดสอบระบบ
+- ทดสอบและปรับปรุงการทำงานของเว็บไซต์
 
 ## 🚀 Quick Start
 
